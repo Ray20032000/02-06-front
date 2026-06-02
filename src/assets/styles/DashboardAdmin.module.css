@@ -1,0 +1,14 @@
+.buttonn {
+    color: var(--preto);
+    background-color: var(--cinza);
+    height: 32px;
+    width: 160px;
+    border-radius: 5px;
+    font-size: 15px;
+    border: none;
+    cursor: pointer;
+    margin: 7px 10px;
+    font-weight: bold;
+    position: relative;
+    left: 20px;
+}
